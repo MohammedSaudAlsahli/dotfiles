@@ -70,10 +70,6 @@ brew "oven-sh/bun/bun", trusted: true
 brew "supabase/tap/supabase", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
-# Image editing and design software
-cask "affinity"
-# Enable Windows-like alt-tab
-cask "alt-tab"
 # AI Coding Agent IDE
 cask "antigravity-ide"
 # Application uninstaller
@@ -90,8 +86,6 @@ cask "caffeine"
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
-# Image, video and clipboard optimiser
-cask "clop"
 # Free app that makes your Internet safer
 cask "cloudflare-warp"
 # App to build and share containerised applications and microservices
@@ -116,36 +110,21 @@ cask "get-api"
 cask "google-chrome"
 # Menu bar application that displays the CPU speed limit due to thermal issues
 cask "hot"
-# Free and open-source media player
-cask "iina"
-# Free and Open Source Video Editor
-cask "kdenlive"
-# Find shortcuts for any installed application
-cask "keyclu"
 # GPU-based terminal emulator
 cask "kitty"
-# Customise mouse behavior
-cask "linearmouse"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-# AI coding agent desktop client
-cask "opencode-desktop"
-# Peer to peer Bitorrent client
-cask "qbittorrent"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Screenshot measurement and annotation tool
 cask "shottr"
 # Open-source media center
 cask "stremio"
-# Binary releases of VS Code without MS branding/telemetry/licensing
-cask "vscodium"
-# Rust-based terminal
-cask "warp"
 # Handwriting notetaking software
 cask "xournal++"
 # Friendly personal server
 cask "zo"
+mas "Affinity by Canva", id: 6751323445
 mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
 mas "Keynote", id: 361285480
